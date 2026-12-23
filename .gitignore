@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Arduino
+build/
+
+# KiCad temporary files
+*.kicad_prl
+*.kicad_sch.lck
+*.kicad_pcb.lck
+*-backups/
+fp-info-cache
+
+# Operating system
+.DS_Store
+Thumbs.db
