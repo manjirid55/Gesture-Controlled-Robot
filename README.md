@@ -45,9 +45,19 @@ flowchart TD
 5. The microcontroller controls the motors through the motor driver.
 6. The robotic vehicle moves according to the received commands.
 
+
 ## Project Demonstration
 
-A working prototype has been demonstrated through robotic vehicle movement and directional control.
+The working prototype demonstrates wireless robotic vehicle control using hand gestures.
+
+### Prototype Testing
+
+[▶ Watch Project Demonstration](media/demo.mp4)
+
+### YouTube Video
+
+[▶ Watch on YouTube](https://youtu.be/O2FhuWiEf8s)
+
 
 ## Applications
 
