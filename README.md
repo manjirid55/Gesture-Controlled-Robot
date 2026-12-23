@@ -1,9 +1,33 @@
 
 # Gesture Controlled Robot
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+
+**Computer Vision | Embedded Systems | Wireless Robotics**
+
+[Hardware](HARDWARE.md) •
+[Software](SOFTWARE.md) •
+[Demonstration](media/demo.mp4) •
+[Dependencies](requirements.txt)
+
+---
 ## Project Overview
 
 The Gesture Controlled Robot is a robotics club project designed to control a mobile robotic vehicle using real-time hand gestures. The system integrates computer vision, embedded systems, and wireless communication to enable intuitive human-robot interaction.
+
+## Key Features
+
+- Real-time hand gesture recognition
+- Wireless robot control using Wi-Fi and UDP
+- Live video streaming through ESP32-CAM
+- Dual control modes — Gesture and Keyboard
+- Interactive robot control dashboard
+- Custom PCB designed using KiCad
+- Four-wheel robotic platform
 
 ## Objectives
 
@@ -72,7 +96,6 @@ The working prototype demonstrates wireless robotic vehicle control using hand g
 - Obstacle detection and avoidance
 - Improved gesture recognition accuracy
 - Autonomous navigation
-- Real-time camera feedback
 
 ## Project Status
 
