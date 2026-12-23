@@ -15,6 +15,17 @@
 [Dependencies](requirements.txt)
 
 ---
+
+<p align="center">
+  <img src="media/robot-demo.gif"
+       alt="Gesture Controlled Robot Demonstration"
+       width="450">
+</p>
+
+<p align="center">
+  <a href="media/demo.mp4">▶ Full Demonstration</a>
+</p>
+
 ## Project Overview
 
 The Gesture Controlled Robot is a robotics club project designed to control a mobile robotic vehicle using real-time hand gestures. The system integrates computer vision, embedded systems, and wireless communication to enable intuitive human-robot interaction.
